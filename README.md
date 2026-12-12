@@ -1,16 +1,19 @@
 # Awesome-Cloud-Operations-Automation
 
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cloud Operations Automation Banner — IaC, GitOps, FinOps & AIOps" width="100%" />
+</p>
+
 ## Top Cloud Operations Automation Tools Ecosystem
 
 <p align="center">
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-  <img src="https://shields.io" alt="Stars"/>
-  <img src="https://shields.io" alt="Forks"/>
-  <img src="https://shields.io" alt="Issues"/>
-  <img src="https://shields.io" alt="License"/>
-  <img src="https://shields.io" alt="PRs Welcome"/>
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Operations-Automation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Operations-Automation?style=flat-square" alt="Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Operations-Automation/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Operations-Automation?style=flat-square" alt="Forks"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Operations-Automation/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-Operations-Automation?style=flat-square" alt="Issues"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Operations-Automation/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-Operations-Automation?style=flat-square" alt="License"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Operations-Automation/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 ---
@@ -57,7 +60,7 @@ This repository tracks the modern Cloud Operations Automation landscape across t
 
 ## 📊 Sector Overview & Market Dynamics
 
-> The global Cloud Operations Automation, IaC Orchestration, and Autonomous SRE software market exceeds **$21 billion+** in 2026 and is projected to surpass **$54 billion by 2033** (**14.5%+ CAGR**), driven by platform engineering standardization, AI-assisted incident remediation, and automated Kubernetes/GPU cost optimization. Commercial leaders (**IBM Turbonomic**, **HCP Terraform**, **Dynatrace**, **GitLab**, **Harness**, **Shoreline.io**, **Pulumi**, **Spacelift**, **CAST AI**, **env0**) anchor enterprise workflows, while open-source engines (**Ansible**, **OpenTofu**, **Argo CD**, **Atlantis**, **Karpenter**, **KEDA**, **Keptn**, **Robusta**) power self-hosted cloud automation at scale.
+> The global Cloud Operations Automation, IaC Orchestration, and Autonomous SRE software market exceeds **$21 billion+** in 2026 and is projected to surpass **$54 billion by 2033** (**14.5%+ CAGR**), driven by platform engineering standardization, AI-assisted incident remediation, and automated Kubernetes/GPU cost optimization. The sector is **moderately fragmented** across specialized Infrastructure-as-Code, GitOps, FinOps, and AIOps vendors rather than winner-take-all: commercial leaders (**NVIDIA Shoreline.io**, **IBM Turbonomic**, **HCP Terraform**, **Dynatrace**, **GitLab**, **Harness**, **Pulumi**) anchor enterprise workflows, while open-source engines (**Ansible**, **OpenTofu**, **Argo CD**, **Atlantis**, **Karpenter**, **KEDA**, **OpenCost**, **Robusta**) power self-hosted cloud automation at scale.
 
 ---
 
@@ -74,3 +77,50 @@ Below is a detailed comparison of commercial Cloud Operations Automation, IaC Or
 | **[GitLab (CI/CD & GitOps Automation)](https://gitlab.com)** | **~$9B–$11B+ Public Market Cap** (NASDAQ: GLTB) | 🦊 Unified DevSecOps platform combining Git repositories, CI/CD pipelines, Kubernetes GitOps agent, Terraform state, and Duo AI automation. | Kubernetes, AWS, Azure, GCP, Terraform/OpenTofu, Ansible, Docker, Auto DevOps | **$29/user/month** (Premium tier; Ultimate & GitLab Dedicated custom-quoted for enterprise compliance) | **Permanent Free Tier**: **5 GB storage**, **400 compute minutes/month**, & unlimited private repos free forever |
 | **[Harness](https://harness.io)** | **$3.7B Valuation** ($425M+ raised, private unicorn) | 🟦 AI-native Software Delivery & Cloud Operations platform uniting CI/CD, IaC Management (IaCM), Chaos Engineering, Feature Flags, and Cloud Cost Management. | Kubernetes, AWS, Azure, GCP, OpenTofu, Terraform, Helm, Argo CD, Datadog/Prometheus | **$25/developer/month** (Team plans for CI/CD/IaCM; Enterprise custom-quoted by services/cloud spend) | **Permanent Free Tier**: Free forever for up to **5 developers** across CI, CD, IaCM & Feature Flags |
 | **[Pulumi Cloud](https://pulumi.com)** | **~$300M+ Est. Valuation** ($98M+ raised, Series C; NEA & Madrona) | 🟣 Universal Infrastructure-as-Code platform enabling teams to automate cloud ops in TypeScript, Python, Go, C#, and YAML with Pulumi ESC secrets. | AWS, Azure, GCP, OCI, Kubernetes, Cloudflare, 150+ providers; Drift detection & Insights | **$40/month** (Team plan for up to 10 members + usage credits; Enterprise custom-quoted) | **Permanent Free Tier**: **Individual edition** free forever with unlimited deployments & state storage |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Category | Description & Cloud Operations Capabilities |
+|:---|:---|:---|:---|
+| **[Ansible](https://github.com/ansible/ansible)** | [![GitHub stars](https://img.shields.io/github/stars/ansible/ansible?style=social&color=white)](https://github.com/ansible/ansible/stargazers) | ⚙️ Config Management & Automation | Agentless IT & cloud automation engine for configuration management, application deployment, and multi-cloud orchestration via YAML playbooks. |
+| **[OpenTofu](https://github.com/opentofu/opentofu)** | [![GitHub stars](https://img.shields.io/github/stars/opentofu/opentofu?style=social&color=white)](https://github.com/opentofu/opentofu/stargazers) | 🏗️ Infrastructure as Code | Open-source, Linux Foundation-backed fork of Terraform for declarative multi-cloud provisioning, state encryption, and drift management. |
+| **[Pulumi](https://github.com/pulumi/pulumi)** | [![GitHub stars](https://img.shields.io/github/stars/pulumi/pulumi?style=social&color=white)](https://github.com/pulumi/pulumi/stargazers) | 💻 Universal IaC | Infrastructure-as-Code SDK enabling cloud automation in TypeScript, Python, Go, C#, Java, and YAML across 150+ cloud providers. |
+| **[Argo CD](https://github.com/argoproj/argo-cd)** | [![GitHub stars](https://img.shields.io/github/stars/argoproj/argo-cd?style=social&color=white)](https://github.com/argoproj/argo-cd/stargazers) | 🚀 GitOps Continuous Delivery | Declarative, GitOps continuous delivery tool for Kubernetes that automatically syncs cluster state with Git repositories. |
+| **[Ansible AWX](https://github.com/ansible/awx)** | [![GitHub stars](https://img.shields.io/github/stars/ansible/awx?style=social&color=white)](https://github.com/ansible/awx/stargazers) | 🎛️ Automation Control Plane | Web-based UI, REST API, and task engine for Ansible providing RBAC, job scheduling, and centralized playbook execution. |
+| **[Semaphore UI](https://github.com/semaphoreui/semaphore)** | [![GitHub stars](https://img.shields.io/github/stars/semaphoreui/semaphore?style=social&color=white)](https://github.com/semaphoreui/semaphore/stargazers) | 🖥️ Modern Automation UI | Lightweight web UI for running Ansible playbooks, Terraform/OpenTofu, Pulumi, and Bash scripts with RBAC and audit logs. |
+| **[KEDA](https://github.com/kedacore/keda)** | [![GitHub stars](https://img.shields.io/github/stars/kedacore/keda?style=social&color=white)](https://github.com/kedacore/keda/stargazers) | 📈 Event-Driven Autoscaling | Kubernetes Event-driven Autoscaler that scales workloads to zero and back based on 60+ event sources (Kafka, Prometheus, SQS, etc.). |
+| **[Atlantis](https://github.com/runatlantis/atlantis)** | [![GitHub stars](https://img.shields.io/github/stars/runatlantis/atlantis?style=social&color=white)](https://github.com/runatlantis/atlantis/stargazers) | 🔄 Terraform Pull Request Automation | Self-hosted GitOps automation for Terraform/OpenTofu that runs `plan` and `apply` directly from GitHub/GitLab/Bitbucket pull requests. |
+| **[Flux](https://github.com/fluxcd/flux2)** | [![GitHub stars](https://img.shields.io/github/stars/fluxcd/flux2?style=social&color=white)](https://github.com/fluxcd/flux2/stargazers) | 🔁 GitOps Toolkit | CNCF Graduated GitOps operator for Kubernetes keeping clusters in sync with Git, Helm, and OCI repositories with automated image updates. |
+| **[Karpenter](https://github.com/aws/karpenter-provider-aws)** | [![GitHub stars](https://img.shields.io/github/stars/aws/karpenter-provider-aws?style=social&color=white)](https://github.com/aws/karpenter-provider-aws/stargazers) | ⚡ Kubernetes Node Autoscaling | High-performance Kubernetes node lifecycle & bin-packing autoscaler that provisions right-sized EC2/Spot compute in seconds. |
+| **[OpenCost](https://github.com/opencost/opencost)** | [![GitHub stars](https://img.shields.io/github/stars/opencost/opencost?style=social&color=white)](https://github.com/opencost/opencost/stargazers) | 💰 Kubernetes FinOps | CNCF vendor-neutral open-source cost monitoring tool for Kubernetes and cloud spend allocation across AWS, Azure, and GCP. |
+| **[Rundeck](https://github.com/rundeck/rundeck)** | [![GitHub stars](https://img.shields.io/github/stars/rundeck/rundeck?style=social&color=white)](https://github.com/rundeck/rundeck/stargazers) | 🛠️ Runbook Automation | Self-service operations and incident remediation platform that turns complex scripts into safe, auditable automated runbooks. |
+| **[Cloud Custodian](https://github.com/cloud-custodian/cloud-custodian)** | [![GitHub stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers) | 🛡️ Cloud Governance & FinOps | CNCF rules engine for managing cloud accounts—enforcing security policies, tag compliance, and automated off-hours resource cleanup. |
+| **[Robusta](https://github.com/robusta-dev/robusta)** | [![GitHub stars](https://img.shields.io/github/stars/robusta-dev/robusta?style=social&color=white)](https://github.com/robusta-dev/robusta/stargazers) | 🤖 Autonomous K8s Remediation | Open-source Kubernetes troubleshooting and AIOps auto-remediation platform that enriches Prometheus alerts with root-cause context. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Operations-Automation&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Operations-Automation&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+If you find this curated directory helpful, please consider **starring ⭐ the repository** and sharing it with your DevOps, SRE, and Platform Engineering teams!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please open a Pull Request or Issue to suggest new **Cloud Operations Automation**, **IaC**, **GitOps**, **FinOps**, or **AIOps** tools, update pricing tiers, or refine descriptions.
+
+---
+
+## ⚖️ Disclaimer
+
+All trademarks, product names, and logos belong to their respective owners. Pricing, valuation, and free-tier details are compiled from public sources and may change over time.
