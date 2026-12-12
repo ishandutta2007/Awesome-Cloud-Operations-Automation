@@ -111,7 +111,11 @@ Below is a detailed comparison of commercial Cloud Operations Automation, IaC Or
 
 ## 💖 Support
 
-If you find this curated directory helpful, please consider **starring ⭐ the repository** and sharing it with your DevOps, SRE, and Platform Engineering teams!
+Thank you for exploring **Awesome Cloud Operations Automation**! 🙏 If you find this curated directory helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** it for your own reference
+- 📢 **Sharing** it with your DevOps, SRE, and Platform Engineering teams
+- ☕ **[Buying me a coffee / Sponsoring on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 ---
 
