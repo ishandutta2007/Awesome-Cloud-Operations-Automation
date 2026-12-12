@@ -1,6 +1,6 @@
 # Awesome-Cloud-Operations-Automation
 
-# Top Cloud Operations Automation Tools Ecosystem
+## Top Cloud Operations Automation Tools Ecosystem
 
 <p align="center">
   <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
